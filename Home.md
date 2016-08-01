@@ -29,7 +29,7 @@ In my first cut, I did not design for excess vinyl at the sides and hence was ab
 
 Load your design into the cutting software and follow the instructions as indicated by the manufacturer.
 
-#Transferring the vinyl sticker
+#2. Transferring the vinyl sticker
 
 This process was the most tedious one.
 
@@ -41,7 +41,7 @@ I used the glass provided with the photo frame for mine. I first cleaned it up t
 
 Whew.
 
-#Baffling Baffles
+#3. Baffling Baffles
 
 It is important to isolate each LED such that they do not illuminate the adjacent characters unintentionally. Having no access to the laser cutter initially I settled on making my first iteration with some scrap greyboard cut with a scroll saw. The reciprocating motion and repeated cutting of each strip gave me a headache after that.
 
