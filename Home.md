@@ -8,6 +8,8 @@ The design was heavily inspired by the [Javelin's Word Clock](http://www.instruc
 
 #Parts and Materials
 
+Most of the materials were sourced in Singapore so some of the links provided will be for local shops.
+
 1. IKEA RIBBA photo frame
 2. WS2812 LED Strip 30 LEDs/m (121 LEDs ~ 4.04m)
 3. Arduino Uno
