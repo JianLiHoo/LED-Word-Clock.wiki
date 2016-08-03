@@ -17,6 +17,7 @@ Most of the materials were sourced in Singapore so some of the links provided wi
 5. Pushbuttons x 3
 6. 3mm thick Acrylic (Black)
 7. Translucent Plastic Sheet
+8. Peg Mounts w/ adhesive base
 
 #1. Planning the Grid
 
@@ -79,4 +80,29 @@ With the pull down resistor circuit alone I faced issues with the pushbuttons ex
 To find the resistor and capacitor combination I needed, I had to figure out the "bounce" profile of the pushbuttons. I used an oscilloscope for that. I then calculated the resistor and capacitor required with the formula for the time constant.
 
 I recently found this Bounce library method. It may be easier than the hardware method and even the software method where you have to explicitly call for a check. Feel free to try it! <https://learn.digilentinc.com/Documents/257> Software method can be found [here](https://learn.digilentinc.com/Documents/256).
+
+For the buttons I had them soldered to wires with female headers crimped on the other end. The interfacing board then had the male header pins on them for the pushbuttons as well.
+
+4. DC Power Jack
+
+I initally planned for this to be either wall mounted or standing. Hence, I would need the power to be plugged in from 2 orientations; the back and the bottom. The DC power jack has a third leg which forms a simple switch to indicate if a plug has been inserted or not. This is important as what I wanted was to make sure that the clock can only be powered through one jack at a time. Below are the diagrams I had of my configuration.
+
+[Diagram here]
+
+This method is not the best. This is because there may be a chance where the switch does not work quick enough to break the circuits when both plugs are inserted at the same time. I still went ahead with it as the chances for that to happen is slim and since I am using it for myself.
+
+
+I tested the circuit with a breadboard first and then proceeded when I felt the hardware was ready. I left the tweaking of the program later. I had the components laid out to see how they could be fitted and tried to find the neatest way to lay them and wire them as well. I could not use screws to secure them due to the LEDs on the other side and instead got myself some peg mounts which could be attached to the acrylic. Peg mounts for the Arduino had to be modified to be shorter as the Arduino was too thick; when put together prevented the cover to be flushed with the case. I also got some mounts with adhesive backing for the wires. These mounts had holes for a cable ties or twist ties to loop through, keeping wires in place.
+
+I desoldered the existing female headers on the Arduino and replaces them with right angle male headers instead. I then measured the jumper wires required to make the connections to the various components, cut them, and then crimped the female headers on.
+
+6. Closing the Case
+
+With the remaining thickness, I decided to make the back cover with a 5mm clear acrylic. The clear acrylic allows me to easily share the internals to others without having to open it up. I used the laser cutter to cut out the holes for the buttons and DC jack. Standoffs were added between the electronics board and the back cover.
+
+The back cover is secured in place by 4 corner brackets. This was where I started regretting using the IKEA frame. The sides of the frame were actually hollow in the center and covered with the black sticker covering. Each bracket was held onto the frame with 4 wood screws each.
+
+For the DC jack at the bottom, I marked out the shape and drilled away as much as i could before using a file to remove the rest of the material. I then used lacquer to seal up the MDF. I then used screws to secure it into the frame.
+
+7. The Program
 
