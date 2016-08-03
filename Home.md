@@ -62,8 +62,21 @@ To daisy chain the strips together into a continuous strip, I used wires. I pref
 
 On the other side of the black acrylic is the electronics such as the Arduino Uno, Real Time Clock module and an Interfacing circuit I made. The interfacing circuit has the components required for the pushbuttons, RTC module, LED strip and DC power jack to interface to the Arduino. Below are some of the componenets and circuits used for each component.
 
-      1. LED Strip
+1. LED Strip
 
-         A 1000uF (6.3V or higher) capacitor is added across the 5V and Ground(GND). This is to protect the LED strip from voltage surges when the clock is turned on. Male header pins for the wires with the female headers from the LED strip. 
+A 1000uF (6.3V or higher) capacitor is added across the 5V and Ground(GND). This is to protect the LED strip from voltage surges when the clock is turned on. Male header pins for the wires with the female headers from the LED strip.
 
+2. RTC Module
+
+This was a simple routing of connections on the board without any components in between apart from headers. I just wanted a way for it to just plug in.
+
+3. Pushbuttons
+
+I made a pull down resistor circuit for the pushbuttons. I used a pull down resistor circuit to prevent the logic at the pins to "float" and so that when the pushbutton is unpressed, logic at the input is "LOW" and vice versa. To make it easier, one can consider using the internal pull up resistors in the Arduino Uno. More info [here](https://www.arduino.cc/en/Tutorial/InputPullupSerial).
+
+With the pull down resistor circuit alone I faced issues with the pushbuttons experiencing "bouncing". "Bouncing" occurs due to the springing action of the button contacts, causing the signal to oscillate. This short oscillation at times causes the Arduino input to react prematurely. To solve this, I turned to using an Resistor-Capacitor circuit(more info [here](https://learn.digilentinc.com/Documents/258)). The RC Circuit smoothens the bounce into a nice curve up to 5V or down to 0V when the button is pressed or released.
+
+To find the resistor and capacitor combination I needed, I had to figure out the "bounce" profile of the pushbuttons. I used an oscilloscope for that. I then calculated the resistor and capacitor required with the formula for the time constant.
+
+I recently found this Bounce library method. Feel free to try it! [https://learn.digilentinc.com/Documents/257]
 
