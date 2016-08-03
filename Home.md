@@ -16,12 +16,13 @@ Most of the materials were sourced in Singapore so some of the links provided wi
 4. Real Time Clock Module
 5. Pushbuttons x 3
 6. 3mm thick Acrylic (Black)
+7. Translucent Plastic Sheet
 
 #1. Planning the Grid
 
 I designed a grid on Microsoft Publisher. No big reason. Just had the program on my comp and went with it. You could use Adobe Illustrator. But in the end you will need it to be exported to a format that the vinyl cutter (or laser cutter) that you will be using can work with. For mine I used the [Silhouette CAMEO](http://www.silhouetteamerica.com/shop/machines/cameo) which has its proprietary software able to trace the outline from a jpeg file of the letters.
 
-Back to the grid planning, I first decided on the words I would like to use. We have our hours (one to twelve), minutes (five, ten, quarter, twenty, twenty-five, half), "in-betweens" (past, to), "ends" (o'clock), AM/PM and finally some secret messages (Happy Birthday, :) ). I sorted them by the number of characters and started doing like a crossword puzzle. I have yet to figure a trick to it except just doing it till I was happy with it. To get it down to size I tried to link certain words together like a crossword puzzle. I did mine within an 11 x 11 grid.
+Back to the grid planning, I first decided on the words I would like to use. We have our hours (one to twelve), minutes (five, ten, quarter, twenty, twenty-five, half), "in-betweens" (past, to), "ends" (o'clock), AM/PM and finally some secret messages (Happy Birthday, :) ). I sorted them by the number of characters and started doing like a crossword puzzle. I have yet to figure a trick to it except just doing it till I was happy with it. To get it down to size I tried to link certain words together like a crossword puzzle. I did mine within an 11 x 11 grid. You will also notice that I numbered off the boxes in the grid as well. This is useful for programming as well. I will share more on that later.
 
 By using the WS2812 strip i had little choice on the spacing between each LED. With the 60 LEDs/m strip, each LED was ~1.7cm (its actually 1.66 cm apart but I knew I couldnt produce that resolution and hence rounded it up). Hence I could then figure out the dimensions for the clock face.
 
@@ -44,5 +45,25 @@ Whew.
 #3. Baffling Baffles
 
 It is important to isolate each LED such that they do not illuminate the adjacent characters unintentionally. Having no access to the laser cutter initially I settled on making my first iteration with some scrap greyboard cut with a scroll saw. The reciprocating motion and repeated cutting of each strip gave me a headache after that.
+
+To diffuse the light well, a standoff distance between the clock face and LEDs have to be introduced. Too close and the LED bulb will be obvious and too far behind will give unnecessary bulk to the clock. I used wooden blocks which I had cut to varying heights of 10mm and 15mm to see the difference. I chose the 10mm to make space for the other components. I added a translucent plastic sheet behind the clock face to help with the diffusion.
+
+Each baffle piece had slots in them so that they can fit together to form a grid. Once I learnt how to operate the laser cutter, I went ahead to design the pieces in DraftSight. It was a free 2D vector drawing program. You could use Inkscape or even Adobe Illustrator. I cut them out with the laser cutter from acrylic.
+
+The fitting for the pieces was a bit loose though. Looking back, I should have did a test fit on smaller pieces and tweak the tolerances for the fit. Also do note that you will have to take into account the removable protective layer on the acrylic. You could have them removed or leave them on, none of which really matters since its hidden behind the clock face. Since mine was loose, after fitting it together I put a bead of hot glue at each joint to keep it in place. For the large fonts, I broke off some of the pieces as the fonts take up two rows.
+
+4. LED Matrix
+
+I arranged the LED strips in rows of 11, 1.7cm apart, to match the spacing between each LED along the strip. I lightly scored the 2mm black acrylic sheet with a penknife as guides. Before sticking them down, take note of the direction of the LED strip. On the strip you should see an arrow. All the strips should be connected in the direction of the arrow. The matrix should also correspond to your planning grid; the LED strip should start from the corner where the LED is "0". I then used the adhesive backing to secure the LED strip onto the acrylic. I made sure not to stick down the ends first.
+
+To daisy chain the strips together into a continuous strip, I used wires. I prefer stranded wires over single core ones as they offer more flexibility and solder stays on better. I cut the wires to length and proceeded to solder them. I then stuck down the ends to the acrylic. I used a 5mm drill bit to make a hole near the start of the LED strip to run the wire through. I then crimped on female headers onto the wires at the start of the LED strip.
+
+5. The Electronics
+
+On the other side of the black acrylic is the electronics such as the Arduino Uno, Real Time Clock module and an Interfacing circuit I made. The interfacing circuit has the components required for the pushbuttons, RTC module, LED strip and DC power jack to interface to the Arduino. Below are some of the componenets and circuits used for each component.
+
+      1. LED Strip
+
+         A 1000uF (6.3V or higher) capacitor is added across the 5V and Ground(GND). This is to protect the LED strip from voltage surges when the clock is turned on. Male header pins for the wires with the female headers from the LED strip. 
 
 
