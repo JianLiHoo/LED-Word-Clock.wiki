@@ -78,5 +78,5 @@ With the pull down resistor circuit alone I faced issues with the pushbuttons ex
 
 To find the resistor and capacitor combination I needed, I had to figure out the "bounce" profile of the pushbuttons. I used an oscilloscope for that. I then calculated the resistor and capacitor required with the formula for the time constant.
 
-I recently found this Bounce library method. Feel free to try it! [https://learn.digilentinc.com/Documents/257]
+I recently found this Bounce library method. It may be easier than the hardware method and even the software method where you have to explicitly call for a check. Feel free to try it! <https://learn.digilentinc.com/Documents/257> Software method can be found [here](https://learn.digilentinc.com/Documents/256).
 
