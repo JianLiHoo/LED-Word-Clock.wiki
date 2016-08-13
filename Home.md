@@ -104,6 +104,10 @@ A 1000uF (6.3V or higher) capacitor is added across the 5V and Ground(GND). This
 
 ###5.2. RTC Module
 
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/rtcfront.jpg)
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/rtcback.jpg)
+
 This was a simple routing of connections on the board without any components in between apart from headers. I just wanted a way for it to just plug in.
 
 ###5.3. Pushbuttons
@@ -125,6 +129,8 @@ I initally planned for this to be either wall mounted or standing. Hence, I woul
 [Diagram here]
 
 This method is not the best. This is because there may be a chance where the switch does not work quick enough to break the circuits when both plugs are inserted at the same time. I still went ahead with it as the chances for that to happen is slim and since I am using it for myself.
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/cablemanagement.jpg)
 
 I tested the circuit with a breadboard first and then proceeded when I felt the hardware was ready. I left the tweaking of the program later. I had the components laid out to see how they could be fitted and tried to find the neatest way to lay them and wire them as well. I could not use screws to secure them due to the LEDs on the other side and instead got myself some peg mounts which could be attached to the acrylic. Peg mounts for the Arduino had to be modified to be shorter as the Arduino was too thick; when put together prevented the cover to be flushed with the case. I also got some mounts with adhesive backing for the wires. These mounts had holes for a cable ties or twist ties to loop through, keeping wires in place.
 
