@@ -1,7 +1,7 @@
 Welcome to the LED-Word-Clock wiki!
 
-[LED Word Clock](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/FirstPic.jpg)
 ![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/FirstPic.jpg)
+
 #Introduction
 
 I started the Word Clock project before entering university back in (Month) 2014. I wanted to put to practice some of the electronics and programming skills I had put to rest for a good 2 years in the Army. Through this project I got to learn about laser cutting and vinyl cutting as well from [OneMaker Group](http://onemakergroup.sg/) (woohoo shameless plug!)
@@ -21,7 +21,11 @@ Most of the materials were sourced in Singapore so some of the links provided wi
 7. Translucent Plastic Sheet
 8. Peg Mounts w/ adhesive base
 
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/20150331_194551.jpg)
+
 #1. Planning the Grid
+
+
 
 I designed a grid on Microsoft Publisher. No big reason. Just had the program on my comp and went with it. You could use Adobe Illustrator. But in the end you will need it to be exported to a format that the vinyl cutter (or laser cutter) that you will be using can work with. For mine I used the [Silhouette CAMEO](http://www.silhouetteamerica.com/shop/machines/cameo) which has its proprietary software able to trace the outline from a jpeg file of the letters.
 
@@ -30,6 +34,8 @@ Back to the grid planning, I first decided on the words I would like to use. We 
 By using the WS2812 strip i had little choice on the spacing between each LED. With the 60 LEDs/m strip, each LED was ~1.7cm (its actually 1.66 cm apart but I knew I couldnt produce that resolution and hence rounded it up). Hence I could then figure out the dimensions for the clock face.
 
 In my first cut, I did not design for excess vinyl at the sides and hence was able to see gaps at the sides when the sheet was laid in the frame. I also did not flip the image such that it could be stuck on the inside of the glass rather than the outside. Doing so helps protect the vinyl sticker.
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Clock%20Face/Clock%20Face%20Template%20flipped.png)
 
 Load your design into the cutting software and follow the instructions as indicated by the manufacturer.
 
