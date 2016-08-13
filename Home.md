@@ -76,18 +76,25 @@ The fitting for the pieces was a bit loose though. Looking back, I should have d
 
 #4. LED Matrix
 
-![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/LEDmatrix.jpg)
 ![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/lightscoring.jpg)
 
 I arranged the LED strips in rows of 11, 1.7cm apart, to match the spacing between each LED along the strip. I lightly scored the 2mm black acrylic sheet with a penknife as guides. Before sticking them down, take note of the direction of the LED strip. On the strip you should see an arrow. All the strips should be connected in the direction of the arrow. The matrix should also correspond to your planning grid; the LED strip should start from the corner where the LED is "0". I then used the adhesive backing to secure the LED strip onto the acrylic. I made sure not to stick down the ends first.
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/LEDstripnear.jpg)
+Note the arrows on the strip.
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/LEDmatrix.jpg)
 
 To daisy chain the strips together into a continuous strip, I used wires. I prefer stranded wires over single core ones as they offer more flexibility and solder stays on better. I cut the wires to length and proceeded to solder them. I then stuck down the ends to the acrylic. I used a 5mm drill bit to make a hole near the start of the LED strip to run the wire through. I then crimped on female headers onto the wires at the start of the LED strip.
 
 5. The Electronics
 
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/20150331_194400.jpg)
+
 On the other side of the black acrylic is the electronics such as the Arduino Uno, Real Time Clock module and an Interfacing circuit I made. The interfacing circuit has the components required for the pushbuttons, RTC module, LED strip and DC power jack to interface to the Arduino. Below are some of the componenets and circuits used for each component.
 
 1. LED Strip
+
+
 
 A 1000uF (6.3V or higher) capacitor is added across the 5V and Ground(GND). This is to protect the LED strip from voltage surges when the clock is turned on. Male header pins for the wires with the female headers from the LED strip.
 
