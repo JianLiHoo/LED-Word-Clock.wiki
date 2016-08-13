@@ -55,7 +55,15 @@ Whew.
 
 #3. Baffling Baffles
 
-It is important to isolate each LED such that they do not illuminate the adjacent characters unintentionally. Having no access to the laser cutter initially I settled on making my first iteration with some scrap greyboard cut with a scroll saw. The reciprocating motion and repeated cutting of each strip gave me a headache after that.
+It is important to isolate each LED such that they do not illuminate the adjacent characters unintentionally. Having no access to the laser cutter initially I settled on making my first iteration with some scrap greyboard cut with a scroll saw. The reciprocating motion and repeated cutting of each strip gave me a headache after that. I also had to clean up the edges with a pair of scissors.
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/greyboardbaffles1.jpg)
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/greyboardbaffles2.jpg)
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/greyboardbaffles4.jpg)
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/greyboardbaffles3.jpg)
 
 To diffuse the light well, a standoff distance between the clock face and LEDs have to be introduced. Too close and the LED bulb will be obvious and too far behind will give unnecessary bulk to the clock. I used wooden blocks which I had cut to varying heights of 10mm and 15mm to see the difference. I chose the 10mm to make space for the other components. I added a translucent plastic sheet behind the clock face to help with the diffusion.
 
