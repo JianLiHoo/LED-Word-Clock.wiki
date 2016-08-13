@@ -72,7 +72,11 @@ To diffuse the light well, a standoff distance between the clock face and LEDs h
 
 Each baffle piece had slots in them so that they can fit together to form a grid. Once I learnt how to operate the laser cutter, I went ahead to design the pieces in DraftSight. It was a free 2D vector drawing program. You could use Inkscape or even Adobe Illustrator. I cut them out with the laser cutter from acrylic.
 
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/acrylicbaffle4.jpg)
+
 The fitting for the pieces was a bit loose though. Looking back, I should have did a test fit on smaller pieces and tweak the tolerances for the fit. Also do note that you will have to take into account the removable protective layer on the acrylic. You could have them removed or leave them on, none of which really matters since its hidden behind the clock face. Since mine was loose, after fitting it together I put a bead of hot glue at each joint to keep it in place. For the large fonts, I broke off some of the pieces as the fonts take up two rows.
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/brokenbafflepiece.jpg)
 
 #4. LED Matrix
 
