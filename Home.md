@@ -74,7 +74,10 @@ Each baffle piece had slots in them so that they can fit together to form a grid
 
 The fitting for the pieces was a bit loose though. Looking back, I should have did a test fit on smaller pieces and tweak the tolerances for the fit. Also do note that you will have to take into account the removable protective layer on the acrylic. You could have them removed or leave them on, none of which really matters since its hidden behind the clock face. Since mine was loose, after fitting it together I put a bead of hot glue at each joint to keep it in place. For the large fonts, I broke off some of the pieces as the fonts take up two rows.
 
-4. LED Matrix
+#4. LED Matrix
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/LEDmatrix.jpg)
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/lightscoring.jpg)
 
 I arranged the LED strips in rows of 11, 1.7cm apart, to match the spacing between each LED along the strip. I lightly scored the 2mm black acrylic sheet with a penknife as guides. Before sticking them down, take note of the direction of the LED strip. On the strip you should see an arrow. All the strips should be connected in the direction of the arrow. The matrix should also correspond to your planning grid; the LED strip should start from the corner where the LED is "0". I then used the adhesive backing to secure the LED strip onto the acrylic. I made sure not to stick down the ends first.
 
