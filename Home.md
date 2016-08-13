@@ -92,17 +92,17 @@ To daisy chain the strips together into a continuous strip, I used wires. I pref
 
 On the other side of the black acrylic is the electronics such as the Arduino Uno, Real Time Clock module and an Interfacing circuit I made. The interfacing circuit has the components required for the pushbuttons, RTC module, LED strip and DC power jack to interface to the Arduino. Below are some of the componenets and circuits used for each component.
 
-##1. LED Strip
+###5.1. LED Strip
 
 
 
 A 1000uF (6.3V or higher) capacitor is added across the 5V and Ground(GND). This is to protect the LED strip from voltage surges when the clock is turned on. Male header pins for the wires with the female headers from the LED strip.
 
-##2. RTC Module
+###5.2. RTC Module
 
 This was a simple routing of connections on the board without any components in between apart from headers. I just wanted a way for it to just plug in.
 
-##3. Pushbuttons
+###5.3. Pushbuttons
 
 I made a pull down resistor circuit for the pushbuttons. I used a pull down resistor circuit to prevent the logic at the pins to "float" and so that when the pushbutton is unpressed, logic at the input is "LOW" and vice versa. To make it easier, one can consider using the internal pull up resistors in the Arduino Uno. More info [here](https://www.arduino.cc/en/Tutorial/InputPullupSerial).
 
@@ -114,14 +114,13 @@ I recently found this Bounce library method. It may be easier than the hardware 
 
 For the buttons I had them soldered to wires with female headers crimped on the other end. The interfacing board then had the male header pins on them for the pushbuttons as well.
 
-##4. DC Power Jack
+###5.4. DC Power Jack
 
 I initally planned for this to be either wall mounted or standing. Hence, I would need the power to be plugged in from 2 orientations; the back and the bottom. The DC power jack has a third leg which forms a simple switch to indicate if a plug has been inserted or not. This is important as what I wanted was to make sure that the clock can only be powered through one jack at a time. Below are the diagrams I had of my configuration.
 
 [Diagram here]
 
 This method is not the best. This is because there may be a chance where the switch does not work quick enough to break the circuits when both plugs are inserted at the same time. I still went ahead with it as the chances for that to happen is slim and since I am using it for myself.
-
 
 I tested the circuit with a breadboard first and then proceeded when I felt the hardware was ready. I left the tweaking of the program later. I had the components laid out to see how they could be fitted and tried to find the neatest way to lay them and wire them as well. I could not use screws to secure them due to the LEDs on the other side and instead got myself some peg mounts which could be attached to the acrylic. Peg mounts for the Arduino had to be modified to be shorter as the Arduino was too thick; when put together prevented the cover to be flushed with the case. I also got some mounts with adhesive backing for the wires. These mounts had holes for a cable ties or twist ties to loop through, keeping wires in place.
 
@@ -135,5 +134,5 @@ The back cover is secured in place by 4 corner brackets. This was where I starte
 
 For the DC jack at the bottom, I marked out the shape and drilled away as much as i could before using a file to remove the rest of the material. I then used lacquer to seal up the MDF. I then used screws to secure it into the frame.
 
-7. The Program
+#7. The Program
 
