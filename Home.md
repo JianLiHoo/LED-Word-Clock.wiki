@@ -1,7 +1,7 @@
 Welcome to the LED-Word-Clock wiki!
 
 [LED Word Clock](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/FirstPic.jpg)
-
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/FirstPic.jpg)
 #Introduction
 
 I started the Word Clock project before entering university back in (Month) 2014. I wanted to put to practice some of the electronics and programming skills I had put to rest for a good 2 years in the Army. Through this project I got to learn about laser cutting and vinyl cutting as well from [OneMaker Group](http://onemakergroup.sg/) (woohoo shameless plug!)
