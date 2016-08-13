@@ -25,7 +25,7 @@ Most of the materials were sourced in Singapore so some of the links provided wi
 
 #1. Planning the Grid
 
-
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Clock%20Face/Clock%20Face%20Planner.JPG)
 
 I designed a grid on Microsoft Publisher. No big reason. Just had the program on my comp and went with it. You could use Adobe Illustrator. But in the end you will need it to be exported to a format that the vinyl cutter (or laser cutter) that you will be using can work with. For mine I used the [Silhouette CAMEO](http://www.silhouetteamerica.com/shop/machines/cameo) which has its proprietary software able to trace the outline from a jpeg file of the letters.
 
@@ -38,6 +38,8 @@ In my first cut, I did not design for excess vinyl at the sides and hence was ab
 ![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Clock%20Face/Clock%20Face%20Template%20flipped.png)
 
 Load your design into the cutting software and follow the instructions as indicated by the manufacturer.
+
+![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/silhouette-cameo-vinyl-cutter.jpeg)
 
 #2. Transferring the vinyl sticker
 
