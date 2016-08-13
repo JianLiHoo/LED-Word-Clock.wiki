@@ -86,23 +86,23 @@ Note the arrows on the strip.
 
 To daisy chain the strips together into a continuous strip, I used wires. I prefer stranded wires over single core ones as they offer more flexibility and solder stays on better. I cut the wires to length and proceeded to solder them. I then stuck down the ends to the acrylic. I used a 5mm drill bit to make a hole near the start of the LED strip to run the wire through. I then crimped on female headers onto the wires at the start of the LED strip.
 
-5. The Electronics
+#5. The Electronics
 
 ![](https://github.com/JianLiHoo/LED-Word-Clock/blob/master/Word%20Clock/Pictures/20150331_194400.jpg)
 
 On the other side of the black acrylic is the electronics such as the Arduino Uno, Real Time Clock module and an Interfacing circuit I made. The interfacing circuit has the components required for the pushbuttons, RTC module, LED strip and DC power jack to interface to the Arduino. Below are some of the componenets and circuits used for each component.
 
-1. LED Strip
+##1. LED Strip
 
 
 
 A 1000uF (6.3V or higher) capacitor is added across the 5V and Ground(GND). This is to protect the LED strip from voltage surges when the clock is turned on. Male header pins for the wires with the female headers from the LED strip.
 
-2. RTC Module
+##2. RTC Module
 
 This was a simple routing of connections on the board without any components in between apart from headers. I just wanted a way for it to just plug in.
 
-3. Pushbuttons
+##3. Pushbuttons
 
 I made a pull down resistor circuit for the pushbuttons. I used a pull down resistor circuit to prevent the logic at the pins to "float" and so that when the pushbutton is unpressed, logic at the input is "LOW" and vice versa. To make it easier, one can consider using the internal pull up resistors in the Arduino Uno. More info [here](https://www.arduino.cc/en/Tutorial/InputPullupSerial).
 
@@ -114,7 +114,7 @@ I recently found this Bounce library method. It may be easier than the hardware 
 
 For the buttons I had them soldered to wires with female headers crimped on the other end. The interfacing board then had the male header pins on them for the pushbuttons as well.
 
-4. DC Power Jack
+##4. DC Power Jack
 
 I initally planned for this to be either wall mounted or standing. Hence, I would need the power to be plugged in from 2 orientations; the back and the bottom. The DC power jack has a third leg which forms a simple switch to indicate if a plug has been inserted or not. This is important as what I wanted was to make sure that the clock can only be powered through one jack at a time. Below are the diagrams I had of my configuration.
 
@@ -127,7 +127,7 @@ I tested the circuit with a breadboard first and then proceeded when I felt the 
 
 I desoldered the existing female headers on the Arduino and replaces them with right angle male headers instead. I then measured the jumper wires required to make the connections to the various components, cut them, and then crimped the female headers on.
 
-6. Closing the Case
+#6. Closing the Case
 
 With the remaining thickness, I decided to make the back cover with a 5mm clear acrylic. The clear acrylic allows me to easily share the internals to others without having to open it up. I used the laser cutter to cut out the holes for the buttons and DC jack. Standoffs were added between the electronics board and the back cover.
 
